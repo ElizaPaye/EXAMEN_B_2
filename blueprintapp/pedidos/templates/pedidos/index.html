@@ -28,10 +28,10 @@ Pedidos
                 {% for pedido in pedidos %}
                 <tr>
                     <td>{{ pedido.id }}</td>
-                    <td>{{ pedido.fecha }}</td>
+                    <td>{{ pedido.fecha.strftime('%Y-%m-%d') }}</td>
                     <td>{{ pedido.monto }}</td>
-                    <td>{{ pedido.cliente_id.nombre }}</td>
-                    <td>{{ pedido.producto_id.nombre }}</td>
+                    <td>{{ pedido.cliente.nombre }}</td>
+                    <td>{{ pedido.producto.nombre }}</td>
                 </tr>
                 {% endfor %}
             </tbody>

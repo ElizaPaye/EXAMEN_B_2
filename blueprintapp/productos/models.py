@@ -1,14 +1,12 @@
 from blueprintapp.app import db
 
 class Producto(db.Model):
-
     __tablename__ = "productos"
 
-    id = db.Column(db.Integer,primary_key=True)
-    nombre = db.Column(db.String,nullable=False)
-    precio = db.Column(db.Float,nullable=False)
-    stock = db.Column(db.Integer,nullable=False)
-    pedidos = db.relationship('Pedido',backref='producto',lazy=True)
+    id = db.Column(db.Integer, primary_key=True)
+    nombre = db.Column(db.String, nullable=False)
+    precio = db.Column(db.Float, nullable=False)
+    stock = db.Column(db.Integer, nullable=False)
 
     def __repr__(self):
         return f"<PRODUCTO: {self.nombre}>"
