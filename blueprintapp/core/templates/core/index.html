@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% block title %}
+Inicio
+{% endblock %}
+{% block content %}
+<div class="text-center mt-5">
+    <h1 class="display-4 fw-bold">
+        Sistema TechBol
+    </h1>
+    <p class="lead mt-3">
+        Gestión de clientes,
+        productos y pedidos
+    </p>
+</div>
+<div class="row mt-5">
+    <div class="col-md-4">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h3>Clientes</h3>
+                <p>
+                    Administrar clientes
+                </p>
+
+                <a href="{{ url_for('bp_clientes.index') }}"class="btn btn-primary">Ver Clientes</a>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h3>Productos</h3>
+                <p>
+                    Administrar productos
+                </p>
+
+                <a href="{{ url_for('bp_productos.index') }}"class="btn btn-success">Ver Productos</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h3>Pedidos</h3>
+                <p>
+                    Administrar pedidos
+                </p>
+                <a href="{{ url_for('bp_pedidos.index') }}"class="btn btn-dark">Ver Pedidos</a>
+
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
